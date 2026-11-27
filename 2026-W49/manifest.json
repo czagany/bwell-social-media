@@ -1,0 +1,91 @@
+{
+ "batch": "2026-W49",
+ "items": [
+  {
+   "id": "w49-01",
+   "pillar": "P2 Lezáratlan ciklusok és rend",
+   "kb": [
+    "EBOOK hatekony_cegvezeto #37: fordítsd meg a sorrendet — ne kezdj újba, amíg néhány régit teljesen le nem zártál; a ház hetente néhányszor úgyis ég",
+    "EBOOK hatekony_cegvezeto #36: a rakott szekér — egy elvégzett feladat helyére kettő-három jön; nem gyorsabban, hanem hatékonyabban (háttér)",
+    "EBOOK hatekonysag_elerese_kezikonyv #13: az „apránként, majd folyamatosan” hozzáállás kudarchoz vezet (háttér)"
+   ],
+   "feed_image": "w49-01_feed.jpg",
+   "story_image": "w49-01_story.jpg",
+   "caption_fb": "Gyorsabban dolgozol, tovább maradsz, hazaviszed a munkát, nem mész szabadságra. És mégis: egy elvégzett feladat helyére kettő jön. Ismerős?\n\nEz nem tempó kérdése. Egy rakott szekérre nem lapátolunk még többet, és a te napod is ilyen szekér. A megoldás nem az, hogy még gyorsabban tolod. Az, hogy megfordítod a sorrendet.\n\nNe kezdj új dologba, amíg néhány régit teljesen le nem zártál. Nem félig, nem „majd folytatom”, hanem úgy, hogy kész, és többet nem kell rá gondolni. Közben ég a ház? Hetente néhányszor mindig égni fog. Oltsd el, aztán menj vissza a régihez.\n\nAz eleje mindig kellemetlen, mert a régi ügyek azért régiek, mert nem volt kedved hozzájuk. De minden lezárt ügy eggyel kevesebb, amire a fejed visszajár, és egy idő után megint kilátsz: látod, mi fontos, és mi csak hangos.\n\nMa csak ennyi: három régi ügy, az elsőt zárd le. Melyik lesz az?",
+   "caption_ig": "Gyorsabban dolgozol, tovább maradsz, hazaviszed a munkát, és mégis egy elvégzett feladat helyére kettő jön. Ez nem tempó kérdése, hanem sorrendé: ne kezdj új dologba, amíg néhány régit teljesen le nem zártál, és ha közben ég a ház, oltsd el, aztán menj vissza a régihez. Az eleje kellemetlen, mert a régi ügyek azért régiek, mert nem volt kedved hozzájuk, de minden lezárt ügy eggyel kevesebb, amire a fejed visszajár.\n\nMa csak ennyi: három régi ügy, és az elsőt zárd le.\n\n#cégvezető #rend #nyitottügyek #hatékonyság #vezetés #kkv #tipp #bwell",
+   "schedule": {
+    "feed": "2026-12-01T08:00:00+01:00",
+    "story": "2026-12-01T12:30:00+01:00"
+   },
+   "alt": "Előbb a régit, aztán az újat."
+  },
+  {
+   "id": "w49-02",
+   "pillar": "P3 Kontroll és delegálás",
+   "kb": [
+    "HUN03 #96: két fázis — indításkor a vezető maga csinálja és közben tanít; amikor az emberek már termelnek, át kell lépni az elvégeztetésbe; a kkv-vezető gyakran az első fázisban ragad",
+    "PREZI #16: van egy pont, ahol muszáj kijönni a „mindent én” állapotból (háttér)",
+    "EBOOK hatekony_cegvezeto #33: a lánc vége: a cég a vezető nélkül is működik (háttér)"
+   ],
+   "feed_image": "w49-02_feed.jpg",
+   "story_image": "w49-02_story.jpg",
+   "caption_fb": "Amikor elindul egy cég, a vezető mindent maga csinál. Így helyes. Ő tudja, hogyan kell, és közben megtanítja az embereit is. Ez az első szakasz, és nem lehet átugrani.\n\nAztán jön egy pont, amikor az emberek már tudják a dolgukat. Termelnek, mennek maguktól, nem kell mindent megmutatni. Innentől a vezető dolga más: nem megcsinálni, hanem elvégeztetni. Ez a második szakasz.\n\nA legtöbb kkv-vezető az elsőben ragad. Nem döntésből, hanem szokásból. Három, öt, tíz év múlva is ugyanúgy ott van minden feladat végén, mint az első hónapban. És közben azt mondja, hogy nincs ideje semmire.\n\nAz átlépés nem történik meg magától. Nem az emberek nem engedik, hanem a vezető nem lép. Pedig ami indításkor helyes, az három év múlva már csapda: a cég pontosan addig nő, ameddig a te kezed elér.\n\nHány éves a céged? És melyik szakaszban vagy te?",
+   "caption_ig": "Amikor elindul egy cég, a vezető mindent maga csinál, és így helyes: ő tudja, hogyan kell, és közben megtanítja az embereit is. Aztán jön egy pont, amikor ők már tudják a dolgukat, és a vezető feladata innentől nem megcsinálni, hanem elvégeztetni. A legtöbb kkv-vezető mégis az első szakaszban ragad, nem döntésből, hanem szokásból, és a cég pontosan addig nő, ameddig a keze elér.\n\nHány éves a céged, és melyik szakaszban vagy te?\n\n#cégvezető #delegálás #vezetés #kontroll #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2026-12-03T08:00:00+01:00",
+    "story": "2026-12-03T12:30:00+01:00"
+   },
+   "alt": "Hány éves a céged, és még mindig te csinálod?"
+  },
+  {
+   "id": "w49-03",
+   "pillar": "P7 CTA",
+   "kb": [
+    "web /teszt: a kitöltés önmagában elindít valamit — a kérdések olyan területekre viszik a figyelmet, amik eddig is ott voltak, csak nem foglalkozott velük tudatosan",
+    "web /teszt: nincs további lépés, nincs kötelezettség; az eredmény percek alatt e-mailben (háttér)",
+    "web /teszt CTA (hatékonyság teszt) (háttér)"
+   ],
+   "feed_image": "w49-03_feed.jpg",
+   "story_image": "w49-03_story.jpg",
+   "caption_fb": "A héten két kérdést tettünk fel: melyik régi ügyet zárod le ma, és hány éves a céged, amiben még mindig te csinálsz mindent. Ha bármelyiken elakadtál egy pillanatra, az nem véletlen. Egy jó kérdés nem mond újat. Csak odafordítja a figyelmed arra, ami eddig is ott volt, csak nem néztél rá.\n\nEbből van egy teszt is. Egy perc, ingyenes, az eredményt e-mailben kapod. Nem mondja meg, mit csinálj. Megmutatja, hol tartasz most, a többi a te dolgod.\n\nNincs utána további lépés, és nincs kötelezettség.\n\nKitöltöm a tesztet: https://bwell.hu/teszt",
+   "caption_ig": "A héten két kérdést tettünk fel: melyik régi ügyet zárod le ma, és hány éves a céged, amiben még mindig te csinálsz mindent. Egy jó kérdés nem mond újat, csak odafordítja a figyelmed arra, ami eddig is ott volt, csak nem néztél rá. Ebből van egy teszt is: egy perc, ingyenes, az eredményt e-mailben kapod, és nincs utána semmilyen kötelezettség.\n\nA teszt itt van: bwell.hu/teszt\n\n#hatékonyságteszt #cégvezető #hatékonyság #vezetés #vállalkozó #kkv #bwell",
+   "schedule": {
+    "feed": "2026-12-05T08:00:00+01:00",
+    "story": "2026-12-05T12:30:00+01:00"
+   },
+   "alt": "Néha elég egy jó kérdés."
+  },
+  {
+   "id": "w49-t1",
+   "tiktok": true,
+   "from": "w49-01",
+   "images": [
+    "w49-t1_1.jpg",
+    "w49-t1_2.jpg",
+    "w49-t1_3.jpg",
+    "w49-t1_4.jpg",
+    "w49-t1_5.jpg",
+    "w49-t1_6.jpg"
+   ],
+   "caption": "Gyorsabban dolgozol, tovább maradsz, és mégis egy kész feladat helyére kettő jön. Ez nem tempó kérdése, hanem sorrendé. Lapozz végig, a végén egy feladat vár a mai napra.\n\n#cégvezető #rend #nyitottügyek #hatékonyság #kkv",
+   "schedule": "2026-12-02T18:00:00+01:00",
+   "alt": "Egy kész feladat helyére kettő jön."
+  },
+  {
+   "id": "w49-t2",
+   "tiktok": true,
+   "from": "w49-02",
+   "images": [
+    "w49-t2_1.jpg",
+    "w49-t2_2.jpg",
+    "w49-t2_3.jpg",
+    "w49-t2_4.jpg",
+    "w49-t2_5.jpg",
+    "w49-t2_6.jpg"
+   ],
+   "caption": "Az elején a vezető mindent maga csinál, és így helyes. Aztán az emberek már tudják a dolgukat, a vezető mégis ugyanott áll, ahol az első évben. Lapozz végig, a végén egy kérdés vár.\n\n#cégvezető #delegálás #vezetés #hatékonyság #kkv",
+   "schedule": "2026-12-06T18:00:00+01:00",
+   "alt": "Hány éves a céged, és még mindig te csinálod?"
+  }
+ ]
+}
