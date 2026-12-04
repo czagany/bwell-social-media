@@ -1,0 +1,103 @@
+{
+ "batch": "2026-W50",
+ "items": [
+  {
+   "id": "w50-01",
+   "pillar": "P4 Vezetői szokások",
+   "kb": [
+    "EBOOK hatekony_cegvezeto #19: hátralépés és külső nézőpont — belülről sosem lehet átlátni a teljes labirintust, és kijutni sem belőle; a hátralépéshez idő kell",
+    "PREZI #17: miért nem látod belülről könnyen, mi a hiba — a belső vakság és a rendszer hiányzó eleme (háttér)",
+    "EBOOK hatekony_cegvezeto #52: kívülről tisztábban látnak, mint mi a teleragasztott szélvédőnkön át; segítség az embereidtől, a családodtól, külsősöktől (háttér)"
+   ],
+   "feed_image": "w50-01_feed.jpg",
+   "story_image": "w50-01_story.jpg",
+   "caption_fb": "Te építetted a céget, ismersz benne minden csavart. Ha valami nem megy, te tudod a legjobban, miért. Ismerős gondolat? A baj az, hogy általában nem igaz.\n\nAki a labirintusban áll, az a falakat látja. A kijáratot az látja, aki fölötte áll. Egy cégben ugyanez van: belülről azt látod, mi sürgős, ki hibázott, mi ég éppen. Azt nem látod, hogy a rendszerben hol van a lyuk, amin minden héten ugyanaz folyik ki.\n\nNem azért, mert nem vagy elég okos. Azért, mert benne vagy. Amit te építettél, arra te vagy a legvakabb, mert neked minden része magától értetődő.\n\nEzért lép hátra rendszeresen a jó vezető. Kimegy a napi működésből, távolabbról ránéz, és ha kell, megkérdez valakit, aki kívülről látja: egy kollégát, a családját, egy külsőst. Nem megoldást kér tőle, hanem azt, hogy mondja el, mit lát.\n\nEhhez idő kell, és ez az idő nem kiesés a munkából. Ez a vezetői munka egyik legfontosabb része.\n\nMikor léptél utoljára hátra egy lépést a saját cégedtől?",
+   "caption_ig": "Te építetted a céget, ismersz benne minden csavart, ezért azt hiszed, te látod a legjobban, hol a hiba. Pedig aki a labirintusban áll, az a falakat látja, nem a kijáratot, és amit te építettél, arra te vagy a legvakabb, mert neked minden része magától értetődő. A jó vezető ezért rendszeresen hátralép, távolabbról ránéz a cégére, és megkérdez valakit, aki kívülről látja.\n\nMikor léptél utoljára hátra egy lépést a saját cégedtől?\n\n#cégvezető #vezetés #vezetőiszokások #hatékonyság #kkv #vállalkozó #rendszer #bwell",
+   "schedule": {
+    "feed": "2026-12-08T08:00:00+01:00",
+    "story": "2026-12-08T12:30:00+01:00"
+   },
+   "alt": "Pont te látod a legkevésbé. Aki a labirintusban áll, az a falakat látja, nem a kijáratot. Lépj hátra egyet, nézz rá távolabbról, és kérdezz meg valakit, aki kívülről nézi. Ehhez idő kell, és ez az idő nem kiesés. Ez vezetői munka."
+  },
+  {
+   "id": "w50-02",
+   "pillar": "P1 Idő",
+   "kb": [
+    "EBOOK ido_tozsde #5: amikor időt adtak tanulásra, innovációra, alkalmazkodásra, a cég gyarapodott; amikor nem, az eredmények elmaradtak — a fejlesztésre szánt idő nem költség, hanem a növekedés feltétele",
+    "EBOOK ido_tozsde #7: nem csak mennyi időt, hanem mikor — az időzítés és az idő mint tanár (háttér)",
+    "EBOOK ido_tozsde #8: nem leépíteni az időért, hanem sikeresebbé válni és közben időt szerezni (háttér)"
+   ],
+   "feed_image": "w50-02_feed.jpg",
+   "story_image": "w50-02_story.jpg",
+   "caption_fb": "Van egy minta, amit sok cégvezető csak évek múlva vesz észre. Azokban az időszakokban, amikor jutott idő tanulni, kipróbálni valami újat, alkalmazkodni a piachoz, a cég nőtt. Amikor minden perc a napi működésre ment, az eredmények elmaradtak. Nem rögtön, de elmaradtak.\n\nNem azért, mert a tanulás varázslat. Azért, mert aki csak oltja a tüzet, az nem lát előre. Nem veszi észre a változást a piacon, nem próbál ki jobb megoldást, és ugyanazt csinálja, ami tavaly még működött.\n\nA legtöbb vezető ezt tudja, és mégis a fejlesztésre szánt idő esik ki először. Mert az nem sürgős. A beérkező rendelés, a reklamáció, a kolléga kérdése mind sürgősebb. A tanulás ráér. Aztán évekig ráér.\n\nA fejlesztésre szánt idő nem költség, amit megspórolsz, ha nincs. Feltétel. Ha nincs, a cég nem nő, csak forog.\n\nMikor volt utoljára egy olyan heted, amiben jutott idő tanulni?",
+   "caption_ig": "Van egy minta, amit sok cégvezető csak évek múlva vesz észre: amikor jutott idő tanulni, kipróbálni valami újat és alkalmazkodni a piachoz, a cég nőtt, amikor pedig minden perc a napi működésre ment, az eredmények elmaradtak. A fejlesztésre szánt idő mégis mindig elsőként esik ki, mert nem sürgős, a rendelés és a reklamáció pedig az. Pedig ez az idő nem költség, hanem feltétel: ha nincs, a cég nem nő, csak forog.\n\nMikor volt utoljára egy olyan heted, amiben jutott idő tanulni?\n\n#cégvezető #idő #tanulás #hatékonyság #vezetés #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2026-12-10T08:00:00+01:00",
+    "story": "2026-12-10T12:30:00+01:00"
+   },
+   "alt": "A cég akkor nő, ha van idő tanulni."
+  },
+  {
+   "id": "w50-03",
+   "pillar": "P5 Történetek (saját e-bookok)",
+   "kb": [
+    "EBOOK ido_tozsde #10: a drága, unalmas konferencia — majdnem elaludt, rajzolgatott a jegyzeteire, egyetlen neki szóló mondatért ment; az előadó záró kérdése az idő és a pénz egymásra váltásáról indította el a személyes számvetést",
+    "EBOOK ido_tozsde #8: információéhség — mindent elolvasott az időről; a cél nem leépíteni, hanem sikeresebbé válni és közben időt szerezni (háttér)",
+    "EBOOK ido_tozsde: a konferencia-kérdés által elindított számvetés — munkaidő és a szeretteire szánt idő; kereset és kiadás; megmaradó pénz és megmaradó idő (háttér)"
+   ],
+   "feed_image": "w50-03_feed1.jpg",
+   "feed_images": [
+    "w50-03_feed1.jpg",
+    "w50-03_feed2.jpg",
+    "w50-03_feed3.jpg",
+    "w50-03_feed4.jpg"
+   ],
+   "story_image": "w50-03_story.jpg",
+   "caption_fb": "Ez a történet az egyik alapítónk saját e-bookjából való.\n\nEgy drága vállalkozói konferencián ült, unatkozott, és rajzolgatott a jegyzetei szélére. Azzal a hozzáállással ment oda, hogy ha egyetlen neki szóló mondat elhangzik, már megérte. Az előadó azzal kezdte, hogy az idő a legértékesebb, amink van. Ezt már hallotta. Csalódás volt.\n\nAztán a végén az előadó feltett egy kérdést. Mennyit ér pénzben egy órád? És a céljaid hány órát érnek neked? Ezen elakadt. Soha nem tette fel magának.\n\nHazament, és számolni kezdett. Hány óra megy egy héten a munkára, hány a családjára. Mennyit keres, mire költi, és mennyi pénz meg mennyi idő marad a végén. Mennyit ér neki, hogy azt csinálja, amit akar. Ez a számvetés fordította meg a következő éveit.\n\nNem egy módszer indította el, hanem egy kérdés, amire nem volt válasza. Te meg tudod mondani, mennyit ér egy órád?",
+   "caption_ig": "Egy drága konferencián ült, unatkozott, és azzal a hozzáállással volt ott, hogy ha egyetlen neki szóló mondat elhangzik, már megérte. Az előadó a végén feltett egy kérdést: mennyit ér pénzben egy órád, és a céljaid hány órát érnek neked. Ezen elakadt, hazament, és számolni kezdett, és ez a számvetés fordította meg a következő éveit.\n\nEz a történet az egyik alapítónk saját e-bookjából való. Te meg tudod mondani, mennyit ér egy órád?\n\n#cégvezető #vállalkozó #idő #történet #hatékonyság #kkv #vezetés #bwell",
+   "schedule": {
+    "feed": "2026-12-12T08:00:00+01:00",
+    "story": "2026-12-12T12:30:00+01:00"
+   },
+   "alt": "Egy drága konferencián ült, és majdnem elaludt.",
+   "alts": [
+    "Egy drága konferencián ült, és majdnem elaludt.",
+    "Az előadó azzal kezdte: az idő a legértékesebb.",
+    "Aztán a végén jött egy kérdés.",
+    "Hazament, és számolni kezdett."
+   ]
+  },
+  {
+   "id": "w50-t1",
+   "tiktok": true,
+   "from": "w50-01",
+   "images": [
+    "w50-t1_1.jpg",
+    "w50-t1_2.jpg",
+    "w50-t1_3.jpg",
+    "w50-t1_4.jpg",
+    "w50-t1_5.jpg",
+    "w50-t1_6.jpg"
+   ],
+   "caption": "Te építetted a céget, ezért azt hiszed, te látod a legjobban, hol a hiba. Pedig aki a labirintusban áll, az a falakat látja, nem a kijáratot. Lapozz végig, a végén egy kérdés vár.\n\n#cégvezető #vezetés #hatékonyság #kkv #vállalkozó",
+   "schedule": "2026-12-09T18:00:00+01:00",
+   "alt": "Senki nem látja nálam jobban, mi a baj a cégemben."
+  },
+  {
+   "id": "w50-t2",
+   "tiktok": true,
+   "from": "w50-03",
+   "images": [
+    "w50-t2_1.jpg",
+    "w50-t2_2.jpg",
+    "w50-t2_3.jpg",
+    "w50-t2_4.jpg",
+    "w50-t2_5.jpg",
+    "w50-t2_6.jpg"
+   ],
+   "caption": "Egy unalmas konferencia, egy kérdés a végén, és egy számvetés, ami megfordította a következő éveket. Ez a történet az egyik alapítónk saját e-bookjából való. Lapozz végig.\n\n#cégvezető #idő #vállalkozó #történet #kkv",
+   "schedule": "2026-12-13T18:00:00+01:00",
+   "alt": "Egy drága konferencián ült, és majdnem elaludt."
+  }
+ ]
+}
