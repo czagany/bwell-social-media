@@ -1,0 +1,91 @@
+{
+ "batch": "2026-W51",
+ "items": [
+  {
+   "id": "w51-01",
+   "pillar": "P2 Lezáratlan ciklusok és rend",
+   "kb": [
+    "PREZI #22: le kell húzni a sebtapaszt — lassan fájjon, vagy egy rántással; az egyszeri intenzív lezárás az apránkénti helyett",
+    "PREZI #21: hogyan kezdjek neki — a legelején: összeszedni, felkutatni és lezárni minden régi nyitott ügyet; évekig gyűjtötted, de nem kell évekig rendet tenni (háttér)",
+    "EBOOK hatekony_cegvezeto #30: a lezáratlan dolgok rejtett tényezője — meg nem válaszolt üzenetek, vissza nem hívott emberek, elmaradt papírmunka mint láthatatlan teher (háttér)"
+   ],
+   "feed_image": "w51-01_feed.jpg",
+   "story_image": "w51-01_story.jpg",
+   "caption_fb": "Van egy kérdés, amit az év utolsó heteiben minden cégvezetőnek érdemes feltennie magának. A hátralékod, a régóta nyitva hagyott ügyeid: lassan fájjanak, vagy legyél túl rajtuk egy rántással?\n\nA legtöbben az elsőt választják, nem is tudatosan. Hetente ledolgoznak egyet-kettőt, közben jön öt új, és a kupac nem fogy. Ez a sebtapasz lassú lehúzása. Fáj, és nem ér véget.\n\nA másik út: leülsz egyszer, összeszeded mindet, ami hónapok vagy évek óta ott van, és egy menetben végigmész rajtuk. Döntesz. Lezárod, kidobod vagy kiadod. Nem apránként, hanem egyben.\n\nÉvekig gyűjtötted, ezért sokan azt hiszik, évekig tart rendet tenni is. Nem. Egy rántás jobban fáj, de utána vége.\n\nMi az, amit idén még lezársz, hogy ne vidd át januárba?",
+   "caption_ig": "A régóta nyitva hagyott ügyeid olyanok, mint a sebtapasz: hetente lehúzol egyet-kettőt, közben jön öt új, és a kupac nem fogy. A másik út az, hogy leülsz egyszer, összeszeded mindet, és egy menetben végigmész rajtuk. Évekig gyűjtötted, de nem kell évekig rendet tenni benne.\n\nMi az, amit idén még lezársz, hogy ne vidd át januárba?\n\n#cégvezető #rend #nyitottügyek #hatékonyság #kkv #vállalkozó #évvége #bwell",
+   "schedule": {
+    "feed": "2026-12-15T08:00:00+01:00",
+    "story": "2026-12-15T12:30:00+01:00"
+   },
+   "alt": "Lassan fájjon, vagy egy rántással?"
+  },
+  {
+   "id": "w51-02",
+   "pillar": "P3 Kontroll és delegálás",
+   "kb": [
+    "EBOOK hatekony_cegvezeto #39: rendszerben gondolkodás és a folyamatok leírása — írd le, bármennyire banálisnak tűnik; a szakemberből lett vállalkozó tudása a fejében van, és ami a fejben van, az nem adható ki",
+    "EBOOK hatekony_cegvezeto #17: rendszer = a dolgok módja és sorrendje, amit a vezető és minden munkatárs ugyanúgy ismer (háttér)",
+    "EBOOK hatekony_cegvezeto #18: minden cégfunkciónak saját sorrend kell — nélküle a dolgok vándorolnak, és a munkatársak egymáshoz küldözgetik egymást (háttér)"
+   ],
+   "feed_image": "w51-02_feed.jpg",
+   "story_image": "w51-02_story.jpg",
+   "caption_fb": "Ha szakemberből lettél cégvezető, a szakma java a fejedben van. Hogy glettelés után csiszolni kell, aztán festeni, a végén takarítani, neked magától értetődő. Ezért nem írod le. Minek, ezt mindenki tudja.\n\nAztán felveszel valakit, és kiderül, hogy nem tudja. Vagy tudja, csak más sorrendben csinálja. Te odamész, elmondod, kijavítod, és jövő héten ugyanezt elölről.\n\nAmi a fejedben van, azt nem tudod kiadni. Amit leírtál, azt igen. A leírt folyamat helyetted válaszol, amikor nem vagy ott.\n\nA tipp ezért egyszerű. Válassz egy folyamatot, ami ma csak a te fejedben él. Írd le lépésről lépésre, mit mi után és miért úgy, akkor is, ha banálisnak tűnik. Add oda annak, aki csinálja, és figyeld, hol kérdez vissza. Ahol elakad, ott hiányos a leírás. Pótold, és add ki újra.\n\nSzámlázásra, beszerzésre, ügyfélpanaszra ugyanígy működik. Melyik az a folyamat nálatok, amit még senki nem írt le?",
+   "caption_ig": "Ha szakemberből lettél cégvezető, a szakma java a fejedben van, és azt hiszed, ezt mindenki tudja, ezért nem írod le. Aztán felveszel valakit, és kiderül, hogy nem tudja, vagy más sorrendben csinálja, te pedig hetente újra elmondod. Ami a fejedben van, azt nem tudod kiadni, amit leírtál, azt igen, ezért írd le lépésről lépésre, akkor is, ha banálisnak tűnik.\n\nMelyik az a folyamat nálatok, amit még senki nem írt le?\n\n#cégvezető #delegálás #folyamat #rendszer #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2026-12-17T08:00:00+01:00",
+    "story": "2026-12-17T12:30:00+01:00"
+   },
+   "alt": "Írd le, amit nálatok mindenki tud."
+  },
+  {
+   "id": "w51-03",
+   "pillar": "P1 Idő",
+   "kb": [
+    "EBOOK hatekony_cegvezeto #43: a pihenés nem old meg semmit — a vezető a nap végén csak pihenni akar, bízva, hogy holnap többre lesz képes; ha ez működne, már rég megoldódott volna; a tehermentesítés a lezárásból jön",
+    "EBOOK hatekonysag_elerese_kezikonyv #15: a „majd holnap” hit — ha így működne, a holnap sosem jönne el, és már rég készen lennénk (háttér)",
+    "EBOOK hatekony_cegvezeto #42: a „nincs időm” mögött a sok nyitott ügy és a félkésznek elfogadott munka áll (háttér)"
+   ],
+   "feed_image": "w51-03_feed.jpg",
+   "story_image": "w51-03_story.jpg",
+   "caption_fb": "Év vége felé sok cégvezető ugyanazt mondja magának. Most már csak kibírom a szünetig, aztán kipihenem, és januárban újult erővel megy majd minden. Ismerős?\n\nA baj az, hogy ha ez működne, már rég működött volna. Minden szabadság után ugyanoda érkezel vissza: ugyanazok a félbehagyott ajánlatok, meg nem válaszolt levelek és elmaradt visszahívások várnak az asztalon és a fejedben.\n\nMert nem a munka mennyisége fáraszt. Az fáraszt, hogy egyszerre tucatnyi nyitott ügyre figyelsz, és egyik sem zárul le. A pihenés ezt nem oldja meg. A nyitott ügy a szünet alatt is nyitott marad, csak nem nézel rá.\n\nAmi segít, az nem a több pihenés, hanem a kevesebb nyitott ügy. Ülj le még idén, szedd össze, ami régóta ott van, és dönts bennük. Nem mindet kell befejezni. Lezárni kell, és az néha annyi, hogy kimondod: ezt nem csinálom meg.\n\nMikor volt utoljára olyan szabadságod, ami után tényleg könnyebb volt visszajönni?",
+   "caption_ig": "Év vége felé sok cégvezető azt mondja magának, hogy a szünet után majd újult erővel megy minden. Ha ez működne, már rég működött volna, mert minden szabadság után ugyanazok a félbehagyott ügyek várnak az asztalon és a fejedben. Nem a munka mennyisége fáraszt, hanem a tucatnyi nyitott ügy, amire egyszerre figyelsz, és ezt nem a pihenés oldja meg, hanem a lezárás.\n\nMikor volt utoljára olyan szabadságod, ami után tényleg könnyebb volt visszajönni?\n\n#cégvezető #idő #pihenés #évvége #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2026-12-19T08:00:00+01:00",
+    "story": "2026-12-19T12:30:00+01:00"
+   },
+   "alt": "Ha a pihenés megoldaná, már rég megoldódott volna. Nem a munka mennyisége fáraszt, hanem az, hogy egyszerre tucatnyi nyitott ügyre figyelsz. Ezeket a szünet nem viszi el. Januárban ugyanott várnak. Amit még idén lezársz, azt nem viszed magaddal."
+  },
+  {
+   "id": "w51-t1",
+   "tiktok": true,
+   "from": "w51-01",
+   "images": [
+    "w51-t1_1.jpg",
+    "w51-t1_2.jpg",
+    "w51-t1_3.jpg",
+    "w51-t1_4.jpg",
+    "w51-t1_5.jpg",
+    "w51-t1_6.jpg"
+   ],
+   "caption": "A régóta nyitva hagyott ügyeid olyanok, mint a sebtapasz. Lassan húzod, vagy egy rántással? Lapozz végig, a végén egy kérdés vár.\n\n#cégvezető #rend #hatékonyság #kkv #vállalkozó",
+   "schedule": "2026-12-16T18:00:00+01:00",
+   "alt": "Lassan fájjon, vagy egy rántással?"
+  },
+  {
+   "id": "w51-t2",
+   "tiktok": true,
+   "from": "w51-03",
+   "images": [
+    "w51-t2_1.jpg",
+    "w51-t2_2.jpg",
+    "w51-t2_3.jpg",
+    "w51-t2_4.jpg",
+    "w51-t2_5.jpg",
+    "w51-t2_6.jpg"
+   ],
+   "caption": "Sok cégvezető azt hiszi, a karácsonyi szünet majd elviszi a fáradtságot. Pedig a nyitott ügyek januárban ugyanott várnak. Lapozz végig.\n\n#cégvezető #idő #évvége #kkv #vállalkozó",
+   "schedule": "2026-12-20T18:00:00+01:00",
+   "alt": "A szünet után majd újult erővel megy minden."
+  }
+ ]
+}
