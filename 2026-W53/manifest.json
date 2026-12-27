@@ -1,0 +1,105 @@
+{
+ "batch": "2026-W53",
+ "items": [
+  {
+   "id": "w53-01",
+   "pillar": "P5 Történetek (saját e-bookok)",
+   "kb": [
+    "EBOOK ido_tozsde #14: a mókuskerék — embereket vett fel, képezte őket, nem csinálta meg helyettük, mégis néhány havonta újra el volt úszva; a módszerek nem voltak rosszak, egy felismerés hiányzott, és az önmegfigyelés (mit rontok el, mire nem gondoltam, mi a forrás) vezetett el hozzá",
+    "EBOOK ido_tozsde #15: a „majd később kinyitom” fiók — a félbehagyott, elhalasztott feladatok tömege mint az idő legnagyobb rablója (háttér)",
+    "EBOOK ido_tozsde #12–#13: időt venni alkalmazottal, képzéssel, és azzal, hogy nem csinálod meg helyettük, amit ők is tudnak (háttér)"
+   ],
+   "feed_image": "w53-01_feed1.jpg",
+   "feed_images": [
+    "w53-01_feed1.jpg",
+    "w53-01_feed2.jpg",
+    "w53-01_feed3.jpg",
+    "w53-01_feed4.jpg",
+    "w53-01_feed5.jpg"
+   ],
+   "story_image": "w53-01_story.jpg",
+   "caption_fb": "Ez a történet az egyik alapítónk saját e-bookjából való.\n\nÉvekig kereste, hová tűnik az ideje, és közben mindent megtett, amit a témában olvasott. Embereket vett fel, hogy ne neki kelljen mindent csinálnia. Képezte őket, hogy kevesebbet kérdezzenek. Megtanulta nem megcsinálni helyettük azt, amit ők is tudtak, csak mert neki gyorsabban ment.\n\nMűködött is. Egy darabig. Aztán néhány hónap múlva újra ott állt, ahol előtte: el volt úszva, és nem látta, merre a kiút. Mókuskerék volt, egyre jobb módszerekkel.\n\nAkkor abbahagyta a módszerek keresését, és elkezdte figyelni magát. Mit ront el? Mire nem gondolt? Hol van a forrása annak, hogy mindig elfogy az idő?\n\nA válasz nem egy új eszköz volt, és nem is egy újabb ember. Hanem az, amit évek alatt a fejében egy fiókba zárt: minden félbehagyott, elhalasztott, „majd később” ügy. Ezek vitték az idejét, miközben ő a napját szervezte egyre ügyesebben.\n\nHa neked is ismerős a kerék: nem gyorsabban kell hajtani. Egyszer meg kell állni, és lezárni, ami nyitva maradt.",
+   "caption_ig": "Évekig kereste, hová tűnik az ideje: embereket vett fel, képezte őket, és nem csinálta meg helyettük, amit ők is tudtak. Működött egy darabig, aztán néhány hónap múlva újra el volt úszva, és nem látta a kiutat. Amikor a módszerek helyett magát kezdte figyelni, kiderült, hogy nem új eszköz hiányzott, hanem az, amit a fejében egy fiókba zárt: minden félbehagyott, elhalasztott ügy.\n\nEz a történet az egyik alapítónk saját e-bookjából való. Neked is ismerős a kerék?\n\n#cégvezető #vállalkozó #idő #történet #hatékonyság #nyitottügyek #kkv #bwell",
+   "schedule": {
+    "feed": "2026-12-29T08:00:00+01:00",
+    "story": "2026-12-29T12:30:00+01:00"
+   },
+   "alt": "Mindent úgy csinált, ahogy a könyvekben olvasta.",
+   "alts": [
+    "Mindent úgy csinált, ahogy a könyvekben olvasta.",
+    "Embereket vett fel. Képezte őket.",
+    "Néhány hónap, és újra el volt úszva.",
+    "Akkor elkezdte figyelni magát.",
+    "A módszerek jók voltak. Egy dolog hiányzott."
+   ]
+  },
+  {
+   "id": "w53-02",
+   "pillar": "P1 Idő",
+   "kb": [
+    "EBOOK ido_tozsde #1: kezdő vállalkozóként a pénzt, a kapcsolatokat és a nagy ötleteket hitte a legfontosabbnak; évek múlva derült ki, hogy az idő mindnél többet ér — a siker mércéje nem a bevétel, hanem hogy jut-e idő arra, ami fontos",
+    "EBOOK ido_tozsde #32: a több idő nem cél, hanem eredmény (háttér)",
+    "EBOOK hatekony_cegvezeto #1: a valódi luxus a szabad idő, nem a tárgyak (háttér)"
+   ],
+   "feed_image": "w53-02_feed.jpg",
+   "story_image": "w53-02_story.jpg",
+   "caption_fb": "Év végén minden vezető listát ír, ha nem papírra, akkor fejben. Mennyi bevétel, hány új ügyfél, melyik nagy ötlet jön végre.\n\nAz idő ritkán kerül erre a listára. Nem azért, mert nem fontos, hanem mert nem úgy néz ki, mint egy cél. Nincs rajta szám.\n\nPedig aki évek óta csinálja, az előbb-utóbb ugyanarra jut: kezdő vállalkozóként a pénzt, a kapcsolatokat és a nagy ötleteket hitte a legfontosabbnak, és évekkel később derült ki, hogy az idő mindnél többet ért. Csak addigra sokba került, hogy nem volt a lista tetején.\n\nA több idő egyébként nem úgy jön, hogy célnak kitűzöd. Eredmény: abból lesz, hogy rendet raksz abban, ami most viszi.\n\nEgy kérdés az év utolsó napjára: a jövő évi listádon hányadik helyen van az időd?",
+   "caption_ig": "Év végén minden vezető listát ír: mennyi bevétel, hány új ügyfél, melyik nagy ötlet jön végre. Az idő ritkán kerül erre a listára, mert nem úgy néz ki, mint egy cél, nincs rajta szám. Pedig aki évek óta csinálja, az előbb-utóbb ugyanarra jut: az idő mindnél többet ér, csak addigra sokba került, hogy nem volt a lista tetején.\n\nA jövő évi listádon hányadik helyen van az időd?\n\n#cégvezető #idő #évvége #tervezés #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2026-12-31T08:00:00+01:00",
+    "story": "2026-12-31T12:30:00+01:00"
+   },
+   "alt": "Mi áll a jövő évi listád tetején?"
+  },
+  {
+   "id": "w53-03",
+   "pillar": "P3 Kontroll és delegálás",
+   "kb": [
+    "HUN03 #65: teljes munkatársi javaslat — a vezető asztalára ne probléma érkezzen, hanem javaslat: a helyzet, a döntéshez szükséges tények, a javasolt megoldás, és egy hely a jóváhagyásnak vagy elutasításnak",
+    "HUN03 #94 / HUN02 #18: soha ne oldd meg a beosztott által eléd tárt problémát (háttér)",
+    "EBOOK hatekony_cegvezeto #41: bevonás a döntésbe — te mit tennél? (háttér)"
+   ],
+   "feed_image": "w53-03_feed.jpg",
+   "story_image": "w53-03_story.jpg",
+   "caption_fb": "Január első munkanapjain gyorsan kiderül, hogyan működik a céged: ha reggel nyolckor már sorban állnak nálad a kérdésekkel, a döntések még mindig egy helyen születnek. Nálad.\n\nVan erre egy egyszerű szabály, amit az év elején érdemes bevezetni. Aki elakad, ne a problémát hozza be hozzád, hanem egy javaslatot. Egy lapon, négy résszel.\n\nMi a helyzet. Mit tudunk róla, amiből dönteni lehet. Mit javasol ő. És a végén egy sor neked: igen vagy nem, egy aláírás.\n\nEz elsőre többletmunkának tűnik az embereidnek, pedig pont ez a lényeg: a gondolkodás ott marad, ahol a munka van. Nem neked kell megoldanod, csak eldöntened, és az egy perc, nem fél óra.\n\nPár hét múlva azt veszed észre, hogy a javaslatok többsége jó, és egyre kevesebb kérdés jut el az asztalodig. Hány kérdést kaptál ma, amit egy ilyen lap kiváltott volna?",
+   "caption_ig": "Ha január első munkanapján reggel nyolckor már sorban állnak nálad a kérdésekkel, a döntések még mindig egy helyen születnek: nálad. Egy egyszerű szabály segít: aki elakad, ne a problémát hozza, hanem egy javaslatot egy lapon, négy résszel. Mi a helyzet, mit tudunk róla, mit javasol ő, és a végén egy sor neked, ahol igent vagy nemet mondasz.\n\nNem neked kell megoldanod, csak eldöntened. Hány kérdés jutott ma az asztalodig, amit egy ilyen lap kiváltott volna?\n\n#delegálás #cégvezető #vezetés #tipp #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2027-01-02T08:00:00+01:00",
+    "story": "2027-01-02T12:30:00+01:00"
+   },
+   "alt": "Ne problémát kérj. Javaslatot."
+  },
+  {
+   "id": "w53-t1",
+   "tiktok": true,
+   "from": "w53-01",
+   "images": [
+    "w53-t1_1.jpg",
+    "w53-t1_2.jpg",
+    "w53-t1_3.jpg",
+    "w53-t1_4.jpg",
+    "w53-t1_5.jpg",
+    "w53-t1_6.jpg"
+   ],
+   "caption": "Mindent megtett, amit a könyvekben olvasott, mégis néhány havonta újra el volt úszva. Lapozz végig, a végén kiderül, mi hiányzott. Ez a történet az egyik alapítónk saját e-bookjából való.\n\n#cégvezető #idő #történet #hatékonyság #kkv",
+   "schedule": "2026-12-30T18:00:00+01:00",
+   "alt": "Mindent úgy csinált, ahogy a könyvekben olvasta."
+  },
+  {
+   "id": "w53-t2",
+   "tiktok": true,
+   "from": "w53-03",
+   "images": [
+    "w53-t2_1.jpg",
+    "w53-t2_2.jpg",
+    "w53-t2_3.jpg",
+    "w53-t2_4.jpg",
+    "w53-t2_5.jpg",
+    "w53-t2_6.jpg"
+   ],
+   "caption": "Ha a kérdések mind nálad landolnak, a döntések is mind nálad születnek. Egy egyszerű szabály az év elejére, négy lépésben. Lapozz végig.\n\n#delegálás #cégvezető #vezetés #tipp #kkv",
+   "schedule": "2027-01-03T18:00:00+01:00",
+   "alt": "Ne problémát kérj. Javaslatot."
+  }
+ ]
+}
