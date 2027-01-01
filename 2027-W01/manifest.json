@@ -1,0 +1,90 @@
+{
+ "batch": "2027-W01",
+ "items": [
+  {
+   "id": "w01-01",
+   "pillar": "P4 Vezetői szokások",
+   "kb": [
+    "HUN02 #14: a halasztás nem magánügy — amit a vezető félretesz későbbre, az másokat is megakaszt; a nála elakadt aláírás, válasz, döntés az egész cég ügyeit lassítja",
+    "HUN02 #13: az ide-oda utalgatás felelőtlenség — a döntést nem passzolni kell, hanem meghozni (háttér)",
+    "HUN02 #10: minden munka legjobb megoldása megcsinálni, amikor elénk kerül — kezdeményezni, nem máshoz utalni (háttér)"
+   ],
+   "feed_image": "w01-01_feed.jpg",
+   "story_image": "w01-01_story.jpg",
+   "caption_fb": "Az év első teljes munkahete. Van egy kérdés, amit érdemes feltenni, mielőtt az új tervre nézel: mi vár most nálad?\n\nEgy aláírás, amit holnapra hagytál. Egy válasz, amit majd megadsz, ha lesz egy nyugodt perced. Egy ajánlat, amit még át akarsz nézni, mielőtt kimegy.\n\nNálad ez három tétel a listán, és mind várhat egy napot. Csakhogy mindegyik mögött áll valaki: a kolléga, aki nem tud továbblépni, a könyvelő, aki nem tud zárni, az ügyfél, aki közben mástól kér árat.\n\nA halogatás a vezetőnél nem magánügy. Ami a te asztalodon vár, az a cégedben mindenkit vár, és minél többen függenek tőled, annál többet.\n\nEzért az első dolog a héten ne az új terv legyen, hanem az, ami nálad akadt el. Hány ember vár most arra, hogy ránézz?",
+   "caption_ig": "Az aláírás, amit holnapra hagytál, a válasz, amit majd megadsz, az ajánlat, amit még átnéznél: nálad ez három tétel a listán, de mindegyik mögött áll valaki, akinek közben áll a napja. A halogatás a vezetőnél nem magánügy, mert ami a te asztalodon vár, az a cégedben mindenkit vár. Az év első hetén ezért ne az új tervvel kezdj, hanem azzal, ami nálad akadt el.\n\nHány ember vár most arra, hogy ránézz?\n\n#cégvezető #vezetés #halogatás #döntés #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2027-01-05T08:00:00+01:00",
+    "story": "2027-01-05T12:30:00+01:00"
+   },
+   "alt": "Hányan várnak most a te „majd megnézem”‑edre?"
+  },
+  {
+   "id": "w01-02",
+   "pillar": "P2 Lezáratlan ciklusok és rend",
+   "kb": [
+    "HUN02 #16: a lezárás nem bűnbakkeresés, hanem gondoskodás arról, hogy a dolog kezelve maradjon és ne térjen vissza",
+    "HUN02 #15: a helyzeteket gyorsan ÉS véglegesen kell kezelni — ami újra felbukkan, az nem lett lezárva (háttér)",
+    "HUN02 #12: a vezetői siker a gyors lezárás képessége — úgy kezelni egy ügyet, hogy ne kelljen újra kezelni (háttér)"
+   ],
+   "feed_image": "w01-02_feed.jpg",
+   "story_image": "w01-02_story.jpg",
+   "caption_fb": "Ismerős jelenet: kimegy egy hibás számla, elcsúszik egy kiszállítás, lemarad egy visszahívás. Megkérdezed, ki volt. Kiderül. Mondasz neki valamit. Az ügy ezzel lezárult.\n\nAztán két hét múlva ugyanaz a hiba, csak másik ügyfélnél. Megint van felelős, megint van egy beszélgetés, és megint nyugalom van egy ideig.\n\nEgy ügy nem attól van lezárva, hogy megvan, ki rontotta el, és nem is attól, hogy elcsendesedett. Attól, hogy nem jön vissza.\n\nHa ugyanaz a helyzet harmadszor bukkan fel a cégedben, az nem három probléma. Egy, amit egyszer sem kezeltél véglegesen. A felelős megtalálása egy perc. A lezárás az, hogy megnézed, mi engedte át a hibát, és azt rakod rendbe.\n\nMelyik helyzet jött vissza nálad tavaly a legtöbbször?",
+   "caption_ig": "Kimegy egy hibás számla, megkérdezed, ki volt, kiderül, mondasz neki valamit, és az ügy ezzel lezárult. Aztán két hét múlva ugyanaz a hiba jön, csak másik ügyfélnél. Egy ügy nem attól van lezárva, hogy megvan a felelős, hanem attól, hogy nem jön vissza: ha ugyanaz a helyzet harmadszor bukkan fel, az nem három probléma, hanem egy, amit egyszer sem kezeltél véglegesen.\n\nMelyik helyzet jött vissza nálad tavaly a legtöbbször?\n\n#cégvezető #rend #lezárás #problémamegoldás #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2027-01-07T08:00:00+01:00",
+    "story": "2027-01-07T12:30:00+01:00"
+   },
+   "alt": "Egy ügy akkor van lezárva, ha nem jön vissza. Nem attól, hogy megvan a felelős, és nem attól, hogy elcsendesedett. Ha ugyanaz a helyzet harmadszor bukkan fel a cégedben, az nem három probléma, hanem egy, amit egyszer sem kezeltél véglegesen."
+  },
+  {
+   "id": "w01-03",
+   "pillar": "P6 Ügyfélhangok",
+   "kb": [
+    "web: ügyfélvélemény R.Zs., CCA Kft (bwell.hu kezdőoldal, szó szerinti részlet)",
+    "HUN01 #9: elindítani – folytatni – befejezni; a befejezés is a munka része (háttér)"
+   ],
+   "feed_image": "w01-03_feed.jpg",
+   "story_image": "w01-03_story.jpg",
+   "caption_fb": "Ezt egy ügyfelünk írta a tréning után. Egyetlen mondat, és benne van az egész, amiről itt hétről hétre írunk.\n\nElkezdeni könnyű. Minden vezető naponta elkezd valamit: egy ajánlatot, egy új folyamatot, egy beszélgetést, amit be kellene fejezni. A listán úgy néz ki, mintha haladna a cég.\n\nCsakhogy ami el van kezdve, de nincs befejezve, az nem félig kész. Az nyitva van. És a nyitott dolgok nem ülnek csendben a listán: ott vannak a fejedben reggel, az asztalodon délben, és veled jönnek haza este.\n\nUgyanebben a véleményben arról írt, hogy a tréning alatt a kontroll fogalmát értette meg újra. Nem azt, hogy mindent te csinálsz, hanem azt, hogy amit elindítottál, az be is fejeződik.\n\nTe mit kezdtél el tavaly, ami még mindig nincs befejezve?",
+   "caption_ig": "Ezt egy ügyfelünk írta a tréning után, és egyetlen mondatban benne van az egész, amiről itt hétről hétre írunk. Elkezdeni könnyű, minden vezető naponta elkezd valamit, de ami el van kezdve és nincs befejezve, az nem félig kész, hanem nyitva van, és a nyitott dolgok veled jönnek haza este.\n\nTe mit kezdtél el tavaly, ami még mindig nincs befejezve?\n\n#ügyfélvélemény #cégvezető #befejezés #rend #hatékonyság #kkv #vállalkozó #bwell",
+   "schedule": {
+    "feed": "2027-01-09T08:00:00+01:00",
+    "story": "2027-01-09T12:30:00+01:00"
+   },
+   "alt": "A feladatokat nem csak elkezdeni kell, hanem be is kell fejezni, mert a sok befejezetlen feladat káoszt kelt."
+  },
+  {
+   "id": "w01-t1",
+   "tiktok": true,
+   "from": "w01-01",
+   "images": [
+    "w01-t1_1.jpg",
+    "w01-t1_2.jpg",
+    "w01-t1_3.jpg",
+    "w01-t1_4.jpg",
+    "w01-t1_5.jpg",
+    "w01-t1_6.jpg"
+   ],
+   "caption": "Egy aláírás, egy válasz, egy ajánlat, ami nálad vár. A listádon három tétel, a cégedben három ember, akinek áll a napja. Lapozz végig, és számold meg a sajátjaidat.\n\n#cégvezető #vezetés #halogatás #hatékonyság #kkv",
+   "schedule": "2027-01-06T18:00:00+01:00",
+   "alt": "Hányan várnak most a te „majd megnézem”‑edre?"
+  },
+  {
+   "id": "w01-t2",
+   "tiktok": true,
+   "from": "w01-02",
+   "images": [
+    "w01-t2_1.jpg",
+    "w01-t2_2.jpg",
+    "w01-t2_3.jpg",
+    "w01-t2_4.jpg",
+    "w01-t2_5.jpg",
+    "w01-t2_6.jpg"
+   ],
+   "caption": "Megvan, ki rontotta el, mondtál neki valamit, és az ügy lezárult. Aztán két hét múlva jön ugyanaz a hiba. Lapozz végig: mitől van egy ügy tényleg lezárva.\n\n#cégvezető #rend #lezárás #hatékonyság #kkv",
+   "schedule": "2027-01-10T18:00:00+01:00",
+   "alt": "Megvan, ki rontotta el. Megoldva?"
+  }
+ ]
+}
